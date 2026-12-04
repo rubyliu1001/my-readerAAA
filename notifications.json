@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03 23:32",
+  "lastUpdated": "2026-12-04 09:37",
   "totalUnread": 0,
   "notifications": [],
   "currentChart": [
@@ -141,14 +141,6 @@
     },
     {
       "rank": 18,
-      "author": "����",
-      "title": "��ѡ�㿪ʼ�ĳ�������",
-      "status": "ԭ��-����-�����ִ�-����",
-      "wordCount": "����",
-      "url": "https://www.jjwxc.net/onebook.php?novelid=8169007"
-    },
-    {
-      "rank": 19,
       "author": "��֦����",
       "title": "��������ʲô��֪��",
       "status": "ԭ��-����-�ܿ���ʷ-����",
@@ -156,12 +148,20 @@
       "url": "https://www.jjwxc.net/onebook.php?novelid=11056001"
     },
     {
-      "rank": 20,
+      "rank": 19,
       "author": "�����",
       "title": "�����������Ķ��ӷ���",
       "status": "ԭ��-����-�ܿ���ʷ-����",
       "wordCount": "����",
       "url": "https://www.jjwxc.net/onebook.php?novelid=9281234"
+    },
+    {
+      "rank": 20,
+      "author": "����",
+      "title": "��ѡ�㿪ʼ�ĳ�������",
+      "status": "ԭ��-����-�����ִ�-����",
+      "wordCount": "����",
+      "url": "https://www.jjwxc.net/onebook.php?novelid=8169007"
     }
   ]
 }
