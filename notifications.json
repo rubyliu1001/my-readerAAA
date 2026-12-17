@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17 05:29",
+  "lastUpdated": "2026-12-17 14:48",
   "totalUnread": 0,
   "notifications": [],
   "currentChart": [
@@ -117,19 +117,19 @@
     },
     {
       "rank": 15,
-      "author": "����",
-      "title": "�����ԵĽ���У����˫ϵͳ��",
-      "status": "ԭ��-����-�����ִ�-����",
-      "wordCount": "����",
-      "url": "https://www.jjwxc.net/onebook.php?novelid=10878640"
-    },
-    {
-      "rank": 16,
       "author": "��ɽ��",
       "title": "���᳡��Ů��������he��",
       "status": "ԭ��-����-�ܿ���ʷ-����",
       "wordCount": "����",
       "url": "https://www.jjwxc.net/onebook.php?novelid=10321089"
+    },
+    {
+      "rank": 16,
+      "author": "����",
+      "title": "�����ԵĽ���У����˫ϵͳ��",
+      "status": "ԭ��-����-�����ִ�-����",
+      "wordCount": "����",
+      "url": "https://www.jjwxc.net/onebook.php?novelid=10878640"
     },
     {
       "rank": 17,
@@ -141,6 +141,14 @@
     },
     {
       "rank": 18,
+      "author": "�۾�",
+      "title": "ʮһ�궬����",
+      "status": "ԭ��-����-�����ִ�-����",
+      "wordCount": "����",
+      "url": "https://www.jjwxc.net/onebook.php?novelid=10011864"
+    },
+    {
+      "rank": 19,
       "author": "�����ɽ����",
       "title": "��ʦ����̰���ֺ�ɫ",
       "status": "ԭ��-����-�����ִ�-����",
@@ -148,20 +156,12 @@
       "url": "https://www.jjwxc.net/onebook.php?novelid=6331360"
     },
     {
-      "rank": 19,
+      "rank": 20,
       "author": "����",
       "title": "��������޵����˷�����[���]",
       "status": "ԭ��-����-�����ִ�-����",
       "wordCount": "����",
       "url": "https://www.jjwxc.net/onebook.php?novelid=9611175"
-    },
-    {
-      "rank": 20,
-      "author": "����",
-      "title": "���ִ���Ḵ�˽�������",
-      "status": "����-����-�����ִ�-��������",
-      "wordCount": "����",
-      "url": "https://www.jjwxc.net/onebook.php?novelid=10014928"
     }
   ]
 }
