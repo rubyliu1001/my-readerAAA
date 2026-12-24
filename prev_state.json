@@ -15,7 +15,7 @@
     "status": "ԭ��-����-�����ִ�-����",
     "author": "ˮ����",
     "url": "https://www.jjwxc.net/onebook.php?novelid=9323002",
-    "rank": 14
+    "rank": 15
   },
   "��������ĵ�ԭ�䲻�뱻��": {
     "status": "ԭ��-����-�����ִ�-����",
@@ -41,16 +41,16 @@
     "url": "https://www.jjwxc.net/onebook.php?novelid=11171516",
     "rank": 7
   },
-  "��ͨ���һ�����������": {
-    "status": "ԭ��-����-�ܿ���ʷ-����",
-    "author": "������",
-    "url": "https://www.jjwxc.net/onebook.php?novelid=10222595",
-    "rank": 8
-  },
   "���ִ���Ḵ�˽�������": {
     "status": "����-����-�����ִ�-��������",
     "author": "����",
     "url": "https://www.jjwxc.net/onebook.php?novelid=10014928",
+    "rank": 8
+  },
+  "��ͨ���һ�����������": {
+    "status": "ԭ��-����-�ܿ���ʷ-����",
+    "author": "������",
+    "url": "https://www.jjwxc.net/onebook.php?novelid=10222595",
     "rank": 9
   },
   "��Щ����": {
@@ -65,34 +65,34 @@
     "url": "https://www.jjwxc.net/onebook.php?novelid=10321089",
     "rank": 11
   },
-  "����ҹ��": {
-    "status": "ԭ��-����-�ܿ���ʷ-����",
-    "author": "����ޱ��",
-    "url": "https://www.jjwxc.net/onebook.php?novelid=10424366",
-    "rank": 12
-  },
   "ʮһ�궬����": {
     "status": "ԭ��-����-�����ִ�-����",
     "author": "�۾�",
     "url": "https://www.jjwxc.net/onebook.php?novelid=10011864",
-    "rank": 13
-  },
-  "��������޵����˷�����[���]": {
-    "status": "ԭ��-����-�����ִ�-����",
-    "author": "����",
-    "url": "https://www.jjwxc.net/onebook.php?novelid=9611175",
-    "rank": 15
-  },
-  "�㽭�ع��׼������": {
-    "status": "ԭ��-����-�����ִ�-����",
-    "author": "������",
-    "url": "https://www.jjwxc.net/onebook.php?novelid=9893158",
-    "rank": 16
+    "rank": 12
   },
   "��ʦ����̰���ֺ�ɫ": {
     "status": "ԭ��-����-�����ִ�-����",
     "author": "�����ɽ����",
     "url": "https://www.jjwxc.net/onebook.php?novelid=6331360",
+    "rank": 13
+  },
+  "����ҹ��": {
+    "status": "ԭ��-����-�ܿ���ʷ-����",
+    "author": "����ޱ��",
+    "url": "https://www.jjwxc.net/onebook.php?novelid=10424366",
+    "rank": 14
+  },
+  "��������޵����˷�����[���]": {
+    "status": "ԭ��-����-�����ִ�-����",
+    "author": "����",
+    "url": "https://www.jjwxc.net/onebook.php?novelid=9611175",
+    "rank": 16
+  },
+  "�㽭�ع��׼������": {
+    "status": "ԭ��-����-�����ִ�-����",
+    "author": "������",
+    "url": "https://www.jjwxc.net/onebook.php?novelid=9893158",
     "rank": 17
   },
   "�����ҵ�δ���": {
@@ -101,16 +101,16 @@
     "url": "https://www.jjwxc.net/onebook.php?novelid=11202542",
     "rank": 18
   },
-  "������": {
-    "status": "ԭ��-����-�ܿ���ʷ-���",
-    "author": "�����",
-    "url": "https://www.jjwxc.net/onebook.php?novelid=6383032",
-    "rank": 19
-  },
   "��ʵ�˴��ɶ�Ů���": {
     "status": "ԭ��-����-�ܿ���ʷ-���",
     "author": "ѩ����ͷ",
     "url": "https://www.jjwxc.net/onebook.php?novelid=10972838",
+    "rank": 19
+  },
+  "������": {
+    "status": "ԭ��-����-�ܿ���ʷ-���",
+    "author": "�����",
+    "url": "https://www.jjwxc.net/onebook.php?novelid=6383032",
     "rank": 20
   }
 }
